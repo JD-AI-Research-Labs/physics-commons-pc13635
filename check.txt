@@ -1,0 +1,6 @@
+Variables: every four of five ternary entries are uniform at each total.
+Flows over F_3 on K_4: 4374 views with demands, 1 completions each.
+Flows over F_2 on K_5: 5120 views with demands, 2 completions each.
+Arrows: 784 horizontal joints, 3136 triple tests, 153664 vertical tests at both endpoints.
+Binary antiderivatives: all relative phases for periods 1 through 23.
+Spacing rule: 672 cyclic templates with replacements.
